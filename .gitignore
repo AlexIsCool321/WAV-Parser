@@ -1,0 +1,9 @@
+*
+!*.*
+!*/
+
+*.wav
+/OUT/*.h
+
+/.vscode
+/build
